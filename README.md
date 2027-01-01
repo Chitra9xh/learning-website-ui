@@ -1,3 +1,3 @@
 Visit here:
 
-https://chitra9xh.github.io/test-website-ui/
+https://chitra9xh.github.io/learning-website-ui/
